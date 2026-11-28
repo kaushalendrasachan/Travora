@@ -1,0 +1,58 @@
+<% layout("/layouts/boilerplate") %>
+<div class="row">
+    <div class="col-8 offset-2">
+        <br><br>
+        <h3>Create a New Listing</h3>
+            <form action="/listings" method="POST" novalidate class="needs-validation">
+                <div class="mb-3">
+                    <label for="title" class="form-label">Title</label>
+                    <input id="title" name="listing[title]" placeholder="Enter a catchy title for your property" type="text" class="form-control" required>
+                    <div class="invalid-feedback">
+                        Please enter a Catchy Title
+                    </div>
+                </div>
+        
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea name="listing[description]" type="text" class="form-control" required></textarea>
+                    <div class="invalid-feedback">
+                        Please Enter a Short Description
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="image" class="form-label">Image Link</label>
+                    <input name="listing[image][url]" placeholder="Enter Image URL/Link" type="text" class="form-control" >
+                    <div class="invalid-feedback">
+                        Please send valid Image
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="mb-3 col-md-4">
+                        <label for="price" class="form-label">Price</label>
+                        <input name="listing[price]" placeholder="Enter Price Per Night" type="number" class="form-control" required>
+                        <div class="invalid-feedback">
+                            Price Should be Valid
+                        </div>
+                    </div>
+                    <div class="mb-3 col-md-8">
+                        <label for="country" class="form-label">Country</label>
+                        <input name="listing[country]" placeholder="Enter Your Country" class="form-control" required>
+                        <div class="invalid-feedback">
+                            Country Name Should be Valid
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="location" class="form-label">Location</label>
+                    <input name="listing[location]" placeholder="Enter Your Location" type="text" class="form-control" required>
+                    <div class="invalid-feedback">
+                            Location Should be Valid
+                    </div>
+                </div>
+                <br><br>
+                <button class="btn btn-dark add-btn">Add</button>
+                <br><br>
+            </form>
+    </div>
+</div>
